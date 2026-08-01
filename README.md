@@ -232,11 +232,11 @@ Frontend Developer | Web Development Enthusiast
 
 # 📧 Contact
 
-GitHub: https://github.com/your-github-username
+**GitHub:** https://github.com/manjeetchaudhari
 
-LinkedIn: https://linkedin.com/in/your-linkedin-profile
+**LinkedIn:** https://www.linkedin.com/in/manjeetchaudhary01
 
-Email: your-email@example.com
+**Email:** manjeetchau672@gmail.com
 
 ---
 
