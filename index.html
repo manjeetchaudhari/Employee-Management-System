@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo-title">
+        <div class="nav-logo">👨‍💼</div>
+        <h2>Employee Management System</h2>
+    </div>
+
+    <button id="logoutBtn">Logout</button>
+
+</nav>
+
+<div class="container">
+
+    <h1>Employee Dashboard</h1>
+
+    <div class="dashboard">
+
+        <div class="card">
+            <h2 id="totalEmployees">0</h2>
+            <p>Total Employees</p>
+        </div>
+
+        <div class="card">
+            <h2 id="totalSalary">₹0</h2>
+            <p>Total Salary</p>
+        </div>
+
+        <div class="card">
+            <h2 id="totalDepartments">0</h2>
+            <p>Departments</p>
+        </div>
+
+        <div class="card">
+            <h2 id="averageSalary">₹0</h2>
+            <p>Average Salary</p>
+        </div>
+        <div class="card">
+    <h2 id="highestSalary">₹0</h2>
+    <p>Highest Salary</p>
+</div>
+
+<div class="card">
+    <h2 id="lowestSalary">₹0</h2>
+    <p>Lowest Salary</p>
+</div>
+
+    </div>
+
+    <h3>Add Employee</h3>
+
+    <div class="form">
+
+
+        <input type="text" id="empName" placeholder="Employee Name">
+
+        <select id="department">
+    <option value="">Select Department</option>
+    <option>HR</option>
+    <option>IT</option>
+    <option>Finance</option>
+    <option>Marketing</option>
+    <option>Sales</option>
+</select>
+
+        <input type="number" id="salary" placeholder="Salary">
+        
+        <button id="addBtn">Add Employee</button>
+
+    </div>
+
+    <h3>Search Employee</h3>
+
+<input
+type="text"
+id="search"
+placeholder="Search by Name or Department">
+<button id="exportBtn" class="export-btn">
+    📥 Export CSV
+</button>
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="employeeTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+<footer class="footer">
+
+    <p>Employee Management System</p>
+
+    <p>Developed by Manjeet Chaudhary © 2026</p>
+
+</footer>
+<!-- Employee Details Modal -->
+
+<div id="employeeModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <h2>👨 Employee Details</h2>
+
+        <p><strong>ID :</strong> <span id="viewId"></span></p>
+
+        <p><strong>Name :</strong> <span id="viewName"></span></p>
+
+        <p><strong>Department :</strong> <span id="viewDepartment"></span></p>
+
+        <p><strong>Salary :</strong> ₹<span id="viewSalary"></span></p>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
